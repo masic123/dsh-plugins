@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Sidebar balance",
+    "description": "Shows the signed-in DeepSeek account's top-up balance at the right end of the account row at the bottom of the left sidebar. The amount follows Settings → Account and refreshes when the account changes, when the window returns to the foreground, and once a minute while the page is visible. Signed-out accounts show nothing. The badge ignores pointer input, so clicking it still opens the original account menu. It reads the balance through the existing account balance request and stores no credentials."
+  }
+}
