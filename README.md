@@ -4,6 +4,10 @@
 
 > 仓库由 `dsh-sidebar-balance` 更名而来，旧链接会自动跳转到本仓库。
 
+## 示例
+
+![Side Question 示例：主对话右侧打开 Side Question，支线给出答案并提供转为正式对话和归档操作](plugins/dsh-side-question/docs/preview.png)
+
 ## 插件
 
 | 插件 | 功能 |
