@@ -2,11 +2,23 @@
 
 为 [DeepSeek Harness（DSH）](https://github.com/deepseek-ai/deepseek-harness) 写的插件集合。每个 `plugins/` 下的子目录都是一个独立的插件 bundle，可以单独安装、启用或移除。
 
-> 仓库由 `dsh-sidebar-balance` 更名而来，旧链接会自动跳转到本仓库。
-
 ## 示例
 
+### Side Question
+
 ![Side Question 示例：主对话右侧打开 Side Question，支线给出答案并提供转为正式对话和归档操作](plugins/dsh-side-question/docs/preview.png)
+
+### 多模型圆桌群聊
+
+![多模型圆桌群聊示例：不同模型的发言、主持人总结与群聊输入框](plugins/dsh-group-chat/docs/preview.png)
+
+*虚拟演示图：对话和模型回复均为虚构示例数据，非真实会话截图。*
+
+### 侧栏余额
+
+![侧栏余额示例：账号行右侧的余额胶囊](plugins/dsh-sidebar-balance/docs/account-row-preview.png)
+
+*侧栏余额预览为虚拟示例，账号与金额均为演示数据。*
 
 ## 插件
 
