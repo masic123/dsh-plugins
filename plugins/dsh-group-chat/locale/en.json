@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Multi-model roundtable",
+    "description": "Adds a Group chat view to a conversation: a moderator agent reads the shared transcript, picks who speaks next and what to ask, then summarizes when the discussion is complete. Every participant sees all previous replies. Send a topic to start; change the moderator, participants, and reply limit; stop or clear the chat. Replies stream live and the roundtable transcript is stored locally without entering the main conversation log. It uses the model routes authorized by the subagent model selection setting."
+  }
+}

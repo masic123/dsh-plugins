@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Side Question",
+    "description": "为 DeepSeek Harness 增加 Side Question 功能。在已经开始的主对话中输入 /btw <问题> 并回车，问题会立即在右侧栏的 Side Question 标签中开始处理，主任务继续运行。支线从当前对话上下文分叉，可在默认只读的指令下使用工具，支持继续追问和停止；它的消息与工具调用不会进入主对话的模型历史。支线输入框上方的操作条提供「转为正式对话」（完成后可用）和「归档」（带确认与撤销；DSH 会把归档历史保留在磁盘上）。用过的支线提问也会列在主对话的会话面板中，可从那里重新打开。需要单独安装官方 Side conversation 插件（@deepseek-ai/dsh-client-ui-sidechat），由它提供分叉、默认只读策略与右侧聊天界面。"
+  }
+}

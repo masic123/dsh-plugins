@@ -1,0 +1,6 @@
+# Side Question: /btw side questions. The official ui-sidechat plugin is a
+# separate profile bundle and supplies the sidechat Host service and Sidebar UI.
+- insert:
+    - id: side-question
+      name: '@local/dsh-side-question'
+      config: {}

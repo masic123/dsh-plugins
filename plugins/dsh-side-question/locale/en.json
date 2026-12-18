@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Side Question",
+    "description": "Adds Side Question to DeepSeek Harness. In a main conversation that has already started, type /btw <question> and press Enter: the question opens immediately in a Side Question tab in the right Sidebar while the main task keeps running. The tab starts from the conversation so far, can use tools under read-only-by-default instructions, supports follow-ups and Stop, and keeps its messages and tool calls out of the main conversation's model history. A strip above the side conversation's composer offers Continue as conversation (after it finishes) and Archive (with confirmation and Undo; DSH keeps the archived history on disk). Side questions you have used are also listed in the main conversation's Session panel and can be reopened from there. Requires the official Side conversation plugin (@deepseek-ai/dsh-client-ui-sidechat, installed separately) for the fork, read-only-default policy, and right-side chat surface."
+  }
+}
