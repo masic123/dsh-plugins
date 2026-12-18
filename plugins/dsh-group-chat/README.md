@@ -2,9 +2,9 @@
 
 在 DeepSeek Harness 的会话里增加一个原生的「群聊」视图：一位主持人 agent 决定下一位由谁发言、向它提出什么具体要求，并在讨论充分后总结；所有参与模型看到同一份发言记录。
 
-![多模型圆桌群聊示例：ChatGPT、Gemini、Qwen、Kimi 与主持人 DeepSeek 相互讨论](docs/roundtable-preview.png)
+![多模型圆桌群聊示例：ChatGPT、Gemini、Qwen、Kimi 与主持人 DeepSeek 多轮讨论并相互反驳](docs/roundtable-debate.png)
 
-*虚拟演示图：对话和模型回复均为虚构示例数据，非真实会话截图。*
+*虚拟演示图：五家模型的对话、反驳与回应均为虚构示例数据，非真实会话截图。*
 
 ## 使用
 
