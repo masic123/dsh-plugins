@@ -10,7 +10,7 @@
 
 ### 多模型圆桌群聊
 
-![多模型圆桌群聊示例：不同模型的发言、主持人总结与群聊输入框](plugins/dsh-group-chat/docs/preview.png)
+![多模型圆桌群聊示例：ChatGPT、Gemini、Qwen、Kimi 与主持人 DeepSeek 相互讨论](plugins/dsh-group-chat/docs/roundtable-preview.png)
 
 *虚拟演示图：对话和模型回复均为虚构示例数据，非真实会话截图。*
 
