@@ -42,4 +42,4 @@
 
 ## 兼容性
 
-各插件的 `package.json` 用 `engines.dsh` 声明兼容范围，具体版本和已知限制见各个插件目录内的 README。本仓库不包含账号凭证、API Key 或用户数据。
+`dsh-side-question` 与 `dsh-group-chat` 的 `package.json` 通过 `engines.dsh` 声明兼容范围为 `^0.3.0-rc.4`；`dsh-sidebar-balance` 的 `package.json` 目前未声明 `engines.dsh`。具体版本和已知限制见各个插件目录内的 README。本仓库不包含账号凭证、API Key 或用户数据。
